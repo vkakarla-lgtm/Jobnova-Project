@@ -1,0 +1,5 @@
+python-dotenv
+livekit
+livekit-agents
+deepgram-sdk
+openai

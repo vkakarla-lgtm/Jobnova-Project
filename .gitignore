@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment secrets
+.env
+*.env
+*.env.*
+
+# Node
+node_modules/
+
+# macOS
+.DS_Store
+
+# Chrome automation profile
+.chrome_profile/
+
+# Output / generated data
+*.csv
+my_results.csv
+results.csv
+
+# Sensitive candidate data
+candidate.json

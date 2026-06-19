@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+env/
+.env
+
+# Chrome automation profile (large, machine-specific)
+.chrome_profile/
+
+# Secrets
+.env
+*.env.*
+candidate.json
